@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RashiVault — Indian Astrology Snapshot</title>
+  <meta name="description" content="Enter your birth details to get an instant Indian Rashi (approx), Western Sun-sign, life path number and personalised tips." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">RV</div>
+        <div>
+          <h1>RashiVault <small class="sub">Indian Astrology — Instant Rashi (approx)</small></h1>
+        </div>
+      </div>
+      <div class="pill">Privacy: Data stays in your browser</div>
+    </header>
+
+    <div class="grid">
+      <section class="card" aria-label="Input form">
+        <h2 style="margin:0 0 8px">Enter Birth Details</h2>
+        <p class="hint">Provide First name, Surname, Day, Month and Year. (For exact Vedic Rashi you'd also need birth time & place.)</p>
+
+        <form id="astroForm" novalidate>
+          <div class="field">
+            <label for="firstName">First Name</label>
+            <input id="firstName" name="firstName" type="text" placeholder="Amit" required />
+            <div class="err" id="errFirst" style="color:#ff7b7b;font-size:13px;margin-top:6px"></div>
+          </div>
+
+          <div class="field">
+            <label for="lastName">Surname</label>
+            <input id="lastName" name="lastName" type="text" placeholder="Shah" required />
+            <div class="err" id="errLast" style="color:#ff7b7b;font-size:13px;margin-top:6px"></div>
+          </div>
+
+     <div class="field third">
+  <label for="day">Day</label>
+  <select id="day" name="day" required></select>
+  <div class="err" id="errDay" style="color:#ff7b7b;font-size:13px;margin-top:6px"></div>
+</div>
+
+          <div class="field third">
+            <label for="month">Month</label>
+            <select id="month" name="month" required>
+              <option value="">Select month…</option>
+              <option value="1">January</option><option value="2">February</option><option value="3">March</option>
+              <option value="4">April</option><option value="5">May</option><option value="6">June</option>
+              <option value="7">July</option><option value="8">August</option><option value="9">September</option>
+              <option value="10">October</option><option value="11">November</option><option value="12">December</option>
+            </select>
+            <div class="err" id="errMonth" style="color:#ff7b7b;font-size:13px;margin-top:6px"></div>
+          </div>
+
+          <div class="field third">
+            <label for="year">Birth Year</label>
+            <input id="year" name="year" type="number" placeholder="1988" inputmode="numeric" required />
+            <div class="err" id="errYear" style="color:#ff7b7b;font-size:13px;margin-top:6px"></div>
+          </div>
+
+          <div class="field full">
+            <div class="actions">
+              <button type="submit" class="primary">Get My Rashi ✨</button>
+              <button type="button" id="resetBtn" class="ghost">Reset</button>
+              <button type="button" id="shareBtn" class="ghost" title="Share a link with your inputs">Share Link</button>
+              <button type="button" id="demoFill" class="link">Demo Fill</button>
+            </div>
+            <p class="hint">Tip: This uses Sun-sign date mapping to show an approximate Rashi. Exact Vedic Rashi needs birth time & place.</p>
+          </div>
+        </form>
+      </section>
+
+      <section class="card" aria-live="polite" aria-atomic="true">
+        <h2 style="margin:0 0 8px">Your Astrology Snapshot</h2>
+        <div id="result" class="result">
+          <p class="sub">Fill the form and click <strong>Get My Rashi</strong>.</p>
+        </div>
+
+        <div style="margin-top:12px" class="note">
+          Note: Rashi here is an approximation based on Sun-sign mapping. For accurate Vedic calculations we would need time & place of birth and a planetary ephemeris.
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <div>© <span id="yearNow"></span> RashiVault</div>
+      <div class="sub">Made By Kamal</div>
+    </footer>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

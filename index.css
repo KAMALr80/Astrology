@@ -1,0 +1,45 @@
+
+    :root{
+      --bg1:#071026; --bg2:#0b1f2f; --card:#0e1630; --muted:#9fb0c8; --text:#eef6ff; --accent:#f59e0b; --glass:rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Poppins,system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--text);-webkit-font-smoothing:antialiased}
+
+    .wrap{max-width:1100px;margin:28px auto;padding:20px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,#f97316,#f59e0b);display:grid;place-items:center;font-weight:700;color:#071026}
+    h1{margin:0;font-size:20px}
+    .sub{color:var(--muted);font-size:13px}
+
+    .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;margin-top:18px}
+    @media (max-width:980px){.grid{grid-template-columns:1fr}}
+
+    .card{background:linear-gradient(180deg,var(--glass),transparent),var(--card);border-radius:16px;padding:18px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 12px 40px rgba(2,6,23,0.6)}
+    form{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+    .field{grid-column:span 6}
+    .field.third{grid-column:span 4}
+    .field.full{grid-column:1/-1}
+    @media (max-width:700px){.field,.field.third{grid-column:1/-1}}
+
+    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input,select{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text);outline:none}
+    input:focus,select:focus{box-shadow:0 0 0 4px rgba(245,158,11,0.12);border-color:var(--accent)}
+
+    .actions{display:flex;gap:10px;flex-wrap:wrap}
+    button{padding:10px 14px;border-radius:10px;border:0;font-weight:600;cursor:pointer}
+    .primary{background:linear-gradient(90deg,#f97316,#f59e0b);color:#071026}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+    .link{background:transparent;color:var(--muted);text-decoration:underline;padding:8px}
+
+    .hint{color:var(--muted);font-size:13px;margin-top:8px}
+
+    .result{display:grid;gap:12px}
+    .rashi-card{display:grid;grid-template-columns:80px 1fr;gap:14px;align-items:center}
+    .badge{width:80px;height:80px;border-radius:12px;background:linear-gradient(180deg,#0e2340, #082037);display:grid;place-items:center;border:1px solid rgba(255,255,255,0.03)}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03)}
+
+    .note{font-size:13px;color:var(--muted);padding:8px 12px;border-left:3px solid rgba(245,158,11,0.9);background:rgba(255,255,255,0.02);border-radius:8px}
+
+    footer{margin-top:28px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
